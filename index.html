@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bienvenue à bord – Location de voiture</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MENU OVERLAY -->
+  <div class="menu-overlay" id="menuOverlay">
+    <ul>
+      <li><a href="#">Louer une voiture</a></li>
+      <li><a href="#">Louer un utilitaire</a></li>
+      <li><a href="#">Réserver un chauffeur</a></li>
+      <li><a href="#">Découvrez nos agences</a></li>
+      <li><a href="#">Mon Compte</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO / HEADER ===== -->
+  <header class="hero" id="hero">
+    <div class="hero-text">
+      <h1>Bienvenue à bord</h1>
+      <p>Location de voiture 24h/24 et 7j/7</p>
+    </div>
+
+    <!-- SEARCH FORM -->
+    <div class="search-bar">
+      <div class="search-field select-wrap">
+        <select id="agenceSelect">
+          <option value="" disabled selected>Adresse de départ</option>
+          <option value="paris">Agence de Paris</option>
+          <option value="lyon">Agence de Lyon</option>
+          <option value="marseille">Agence de Marseille</option>
+        </select>
+        <span class="arrow-down">▼</span>
+      </div>
+      <div class="search-field date-wrap">
+        <input type="text" id="dateDebut" placeholder="Début de location" readonly />
+        <img src="images/calendrier.jpg" class="cal-icon" alt="calendrier" />
+      </div>
+      <div class="search-field date-wrap">
+        <input type="text" id="dateFin" placeholder="Fin de location" readonly />
+        <img src="images/calendrier.jpg" class="cal-icon" alt="calendrier" />
+      </div>
+      <button class="btn-search" id="btnSearch">Valider ma recherche</button>
+    </div>
+  </header>
+
+  <!-- ===== CATALOGUE ===== -->
+  <main class="catalogue-section">
+    <div class="catalogue-header">
+      <span class="results-count"><strong>4</strong> résultats</span>
+      <div class="sort-wrap">
+        <span>Trier par:</span>
+        <button class="btn-sort active" id="btnSort">Prix Croissant</button>
+      </div>
+    </div>
+
+    <div class="catalogue" id="catalogue">
+
+      <!-- Peugeot 208 -->
+      <article class="car-card" data-price="999">
+        <div class="car-slider">
+          <button class="slider-btn prev" aria-label="Précédent">
+            <img src="images/prev.jpg" alt="prev" />
+          </button>
+          <div class="car-img-wrap">
+            <img src="images/vehicule1.png" alt="Peugeot 208" class="car-img" />
+          </div>
+          <button class="slider-btn next" aria-label="Suivant">
+            <img src="images/next.jpg" alt="next" />
+          </button>
+        </div>
+        <div class="car-info">
+          <h2>Peugeot 208</h2>
+          <p class="car-desc">Diesel, 5 portes, GPS, AutoRadio, Forfait 1000 km (0.5/km supplémentaire)</p>
+          <p class="car-price">999 € – Agence de Paris</p>
+          <button class="btn-reserve">Réserver et payer</button>
+        </div>
+      </article>
+
+      <!-- Ford Focus -->
+      <article class="car-card" data-price="999">
+        <div class="car-slider">
+          <button class="slider-btn prev" aria-label="Précédent">
+            <img src="images/prev.jpg" alt="prev" />
+          </button>
+          <div class="car-img-wrap">
+            <img src="images/vehicule2.png" alt="Ford Focus" class="car-img" />
+          </div>
+          <button class="slider-btn next" aria-label="Suivant">
+            <img src="images/next.jpg" alt="next" />
+          </button>
+        </div>
+        <div class="car-info">
+          <h2>Ford Focus</h2>
+          <p class="car-desc">Diesel, 5 portes, GPS, AutoRadio, Forfait 1000 km (0.5/km supplémentaire)</p>
+          <p class="car-price">999 €</p>
+          <button class="btn-reserve">Réserver et payer</button>
+        </div>
+      </article>
+
+      <!-- Audi A1 -->
+      <article class="car-card" data-price="1100">
+        <div class="car-slider">
+          <button class="slider-btn prev" aria-label="Précédent">
+            <img src="images/prev.jpg" alt="prev" />
+          </button>
+          <div class="car-img-wrap">
+            <img src="images/vehicule3.png" alt="Audi A1" class="car-img" />
+          </div>
+          <button class="slider-btn next" aria-label="Suivant">
+            <img src="images/next.jpg" alt="next" />
+          </button>
+        </div>
+        <div class="car-info">
+          <h2>Audi A1</h2>
+          <p class="car-desc">Diesel, 5 portes, GPS, AutoRadio, Forfait 1000 km (0.55/km supplémentaire)</p>
+          <p class="car-price">1100 € – Agence de Paris</p>
+          <button class="btn-reserve">Réserver et payer</button>
+        </div>
+      </article>
+
+      <!-- Opel Mokka -->
+      <article class="car-card" data-price="1150">
+        <div class="car-slider">
+          <button class="slider-btn prev" aria-label="Précédent">
+            <img src="images/prev.jpg" alt="prev" />
+          </button>
+          <div class="car-img-wrap">
+            <img src="images/vehicule4.png" alt="Opel Mokka" class="car-img" />
+          </div>
+          <button class="slider-btn next" aria-label="Suivant">
+            <img src="images/next.jpg" alt="next" />
+          </button>
+        </div>
+        <div class="car-info">
+          <h2>Opel Mokka</h2>
+          <p class="car-desc">Diesel, 5 portes, GPS, AutoRadio, Forfait 1000 km (0.4/km supplémentaire)</p>
+          <p class="car-price">1150 € – Agence de Paris</p>
+          <button class="btn-reserve">Réserver et payer</button>
+        </div>
+      </article>
+
+    </div><!-- /catalogue -->
+  </main>
+
+  <!-- ===== FOOTER / AGENCE ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-img">
+        <img src="images/agence.jpg" alt="Notre agence de Paris" />
+      </div>
+      <div class="footer-info">
+        <p><strong>Notre agence de Paris</strong></p>
+        <p>300 boulevard de Vaugirard, 75015, Paris</p>
+        <p>Ouvert 7j/7 de 09h à 13h et de 14h à 20h</p>
+        <p>01 49 78 21 33</p>
+        <p><a href="mailto:contact@vtc.com">contact@vtc.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MINI DATEPICKER ===== -->
+  <div class="datepicker-popup" id="datepickerPopup">
+    <div class="dp-header">
+      <button id="dpPrev">&#8249;</button>
+      <span id="dpMonthYear"></span>
+      <button id="dpNext">&#8250;</button>
+    </div>
+    <div class="dp-grid" id="dpGrid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
